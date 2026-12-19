@@ -9,15 +9,9 @@
 </p>
 
 <p align="center">
-  <a href="README.md">
-    <img src="https://flagcdn.com/40x30/us.png" width="28" height="21" hspace="4" alt="English">
-  </a>
-  <a href="docs/README.pt-BR.md">
-    <img src="https://flagcdn.com/40x30/br.png" width="28" height="21" hspace="4" alt="Português (Brasil)">
-  </a>
-  <a href="docs/README.es-ES.md">
-    <img src="https://flagcdn.com/40x30/es.png" width="28" height="21" hspace="4" alt="Español">
-  </a>
+  <a href="README.md"><img src="https://flagcdn.com/40x30/us.png" width="28" height="21" hspace="4" alt="English"></a>
+  <a href="docs/README.pt-BR.md"><img src="https://flagcdn.com/40x30/br.png" width="28" height="21" hspace="4" alt="Português (Brasil)"></a>
+  <a href="docs/README.es-ES.md"><img src="https://flagcdn.com/40x30/es.png" width="28" height="21" hspace="4" alt="Español"></a>
 </p>
 
 
