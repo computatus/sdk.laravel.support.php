@@ -3,6 +3,12 @@
   "type": "library",
   "description": "Computatus SDK Laravel Support Library",
   "license": "MIT",
+  "keywords": [
+    "computatus",
+    "laravel",
+    "support",
+    "framework"
+  ],
   "require": {
     "php": "^8.4",
     "illuminate/support": "^13.0"
@@ -26,6 +32,9 @@
     "allow-plugins": {
       "pestphp/pest-plugin": true
     }
+  },
+  "extra": {
+
   },
   "scripts": {
     "pest:run": [
