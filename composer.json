@@ -1,0 +1,51 @@
+{
+  "name": "computatus.sdk/laravel.support",
+  "type": "library",
+  "description": "Computatus SDK Laravel Support Library",
+  "license": "MIT",
+  "require": {
+    "php": "^8.4",
+    "illuminate/support": "^13.0"
+  },
+  "require-dev": {
+    "orchestra/testbench": "^11.0",
+    "phpunit/phpunit": "^12.5.12",
+    "pestphp/pest": "^4.7"
+  },
+  "autoload": {
+    "psr-4": {
+      "Computatus\\Sdk\\Laravel\\Support\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Computatus\\Sdk\\Laravel\\Support\\Tests\\": "tests/"
+    }
+  },
+  "config": {
+    "allow-plugins": {
+      "pestphp/pest-plugin": true
+    }
+  },
+  "scripts": {
+    "pest:run": [
+      "@pest:run:sqlite",
+      "@pest:run:pgsql"
+    ],
+    "pest:run:sqlite": [
+      "@putenv DB_CONNECTION=sqlite",
+      "@php vendor/bin/pest"
+    ],
+    "pest:run:pgsql": [
+      "docker compose --progress quiet -f .docker/compose/docker-compose.test.yml up -d --wait",
+      "@putenv DB_CONNECTION=pgsql",
+      "@php vendor/bin/pest",
+      "docker compose --progress quiet -f .docker/compose/docker-compose.test.yml down"
+    ]
+  },
+  "scripts-descriptions": {
+    "pest:run": "Run the tests on SQLite, then on PostgreSQL.",
+    "pest:run:sqlite": "Run the tests on SQLite in memory.",
+    "pest:run:pgsql": "Start the test PostgreSQL in Docker, run the tests on it and remove it."
+  }
+}
